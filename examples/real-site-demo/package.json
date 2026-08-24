@@ -1,0 +1,11 @@
+{
+  "name": "real-site-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node ./scripts/build-demo.js",
+    "serve": "python3 -m http.server 4173",
+    "check": "node ./scripts/validate-demo.js",
+    "ui-check": "node ./scripts/ui-check.js"
+  }
+}

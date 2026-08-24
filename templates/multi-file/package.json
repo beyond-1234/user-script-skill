@@ -1,0 +1,18 @@
+{
+  "name": "__NAME__",
+  "version": "__VERSION__",
+  "private": true,
+  "type": "module",
+  "description": "__DESCRIPTION__",
+  "scripts": {
+    "build": "rollup -c",
+    "validate:metadata": "node scripts/validate-metadata.mjs",
+    "smoke": "node scripts/smoke-check.mjs",
+    "check": "npm run validate:metadata && npm run build && npm run smoke"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.3.0",
+    "rollup": "^4.24.0",
+    "rollup-plugin-userscript": "^1.1.0"
+  }
+}

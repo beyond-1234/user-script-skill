@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mock Media Site</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f5f7fb;
+        margin: 0;
+        padding: 24px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(180px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: white;
+        border: 1px solid #d7dce5;
+        border-radius: 10px;
+        padding: 16px;
+      }
+      .card h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+      .card a {
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+      .status {
+        margin-bottom: 16px;
+        color: #334155;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="status">Mock media site</div>
+    <div class="grid" id="media-grid">
+      <article class="card" data-card="video-1">
+        <h3>Video 1</h3>
+        <a href="https://example.com/download/1">Open item</a>
+      </article>
+      <article class="card" data-card="video-2">
+        <h3>Video 2</h3>
+        <a href="https://example.com/download/2">Open item</a>
+      </article>
+      <article class="card" data-card="video-3">
+        <h3>Video 3</h3>
+        <a href="https://example.com/download/3">Open item</a>
+      </article>
+    </div>
+    <script>
+      setTimeout(() => {
+        const grid = document.getElementById('media-grid');
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.dataset.card = 'video-4';
+        card.innerHTML = '<h3>Video 4</h3><a href="https://example.com/download/4">Open item</a>';
+        grid.appendChild(card);
+      }, 1500);
+    </script>
+  </body>
+</html>
